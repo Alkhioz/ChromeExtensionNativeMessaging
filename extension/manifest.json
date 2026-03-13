@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "NativeMessaging",
+  "version": "1.0",
+  "description": "Test connection to Native Host",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Test Host"
+  }
+}
